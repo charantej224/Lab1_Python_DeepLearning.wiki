@@ -15,7 +15,7 @@ Solution: In **StringOperations** class, we declared a method with name **longes
 
 ![Main File for Longest Substring](ScreenShots/ICP_Q_1/Main_File_Q_1.png)<br/>
 ![Longest_substring](ScreenShots/ICP_Q_1/Longest_substring_fun_Q_1.png) <br/>
-![Identifying Longest Sub String in the given input](/home/sivakumar/Pictures/Longest_substring_fun_Q_1.png, /home/sivakumar/Pictures/Main_File_Q_1.png)<br/>
+
 
 
 

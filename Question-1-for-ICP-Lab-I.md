@@ -1,5 +1,5 @@
 # ICP Lab-I 
-## Q.1)##  Write a program to find a longest sub string without repeating characters from a given string input from the console.
+## Q.1) Write a program to find a longest sub string without repeating characters from a given string input from the console.
 
 Solution: In **StringOperations** class, we declared a method with name **longest_subtring** which accepts only one argument i.e., input and performs the operation to find the longest sub string as follows.</br>
 

@@ -25,7 +25,7 @@ Solution: In **StringOperations** class, we declared a method with name **longes
 Sample Input: ‘ababcdxa’ <br/>
 Sample Output: **abcdx** <br/>
 Sample Input: 'abcdefghijabcdefghij' <br/>
-Sample Output: **abcdefijklm** <br/>
+Sample Output: **abcdefij** <br/>
 Sample Input: 'abcbabcdef' <br/>
 Sample Output: **abc** <br/>
 

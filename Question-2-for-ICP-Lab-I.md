@@ -13,3 +13,8 @@
 ![Main File for Sorted Tuples](ScreenShots/ICP_Q_1/Q_2_Main_File_tuple_sort.png) <br/>
 ![Functionality of Sorted Tuple](ScreenShots/ICP_Q_1/Q_2_Sorted_tuple_function.png)
 
+
+## Output:<br/>
+John : [(‘Physics’, 80), (‘Science’, 95)] <br/> Daniel : [ (’History’, 75), (‘Science’, 90)] <br/> Mark : [ (‘Maths’, 100), (‘Social’, 95)]
+
+

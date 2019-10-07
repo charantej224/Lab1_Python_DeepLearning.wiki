@@ -19,7 +19,6 @@ Solution: In **StringOperations** class, we declared a method with name **longes
 
 **Functionality of Longest Substring**
 
-![]https://github.com/charantej224/Lab1_Python_DeepLearning/blob/master/ScreenShots/ICP_Q_1/Q_1_Longest_Substring_Fun.png
 
 
 

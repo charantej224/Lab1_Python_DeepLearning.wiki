@@ -8,3 +8,5 @@ Sample Input: 'abcdefghijabcdefghij'
 Sample Output: abcdefijklm
 Sample Input: 'abcbabcdef'
 Sample Output: 'abc'
+
+![These Images describing the functionality of longest substring in the given input](/home/sivakumar/Pictures/Longest_substring_fun_Q_1.png, /home/sivakumar/Pictures/Main_File_Q_1.png)

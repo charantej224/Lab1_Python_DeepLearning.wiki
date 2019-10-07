@@ -30,5 +30,5 @@ Sample Output: **abcdx** <br/>
 Sample Input: 'abcdefghijabcdefghij' <br/>
 Sample Output: **abcdefghij** <br/>
 Sample Input: 'abcbabcdef' <br/>
-Sample Output: **abc** <br/>
+Sample Output: **abcdef** <br/>
 

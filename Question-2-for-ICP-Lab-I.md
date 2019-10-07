@@ -10,8 +10,11 @@
 **Step 3**: Step 1 and Step 2 will perform till the last tuple presented in the **student_marks** list.<br/>
 **Step 4**: Retrieve and store the elements in sorted order using sorted method based on key values.
 
-Main File:<br/> 
-![](https://github.com/charantej224/Lab1_Python_DeepLearning/blob/master/ScreenShots/ICP_Q_1/Q_2_Main_File_tuple_sort.png <br/> Functionality File) <br/> ![] https://github.com/charantej224/Lab1_Python_DeepLearning/blob/master/ScreenShots/ICP_Q_1/Q_2_Sorted_tuple_function.png
+Main File:
+![](https://github.com/charantej224/Lab1_Python_DeepLearning/blob/master/ScreenShots/ICP_Q_1/Q_2_Main_File_tuple_sort.png  
+
+Functionality File) 
+![] https://github.com/charantej224/Lab1_Python_DeepLearning/blob/master/ScreenShots/ICP_Q_1/Q_2_Sorted_tuple_function.png
 
 
 

@@ -11,10 +11,10 @@
 **Step 4**: Retrieve and store the elements in sorted order using sorted method based on key values.
 
 Main File:
-![](https://github.com/charantej224/Lab1_Python_DeepLearning/blob/master/ScreenShots/ICP_Q_1/Q_2_Main_File_tuple_sort.png  
+![](https://github.com/charantej224/Lab1_Python_DeepLearning/blob/master/ScreenShots/ICP_Q_1/Q_2_Main_File_tuple_sort.png)  
 
 Functionality File) 
-![] https://github.com/charantej224/Lab1_Python_DeepLearning/blob/master/ScreenShots/ICP_Q_1/Q_2_Sorted_tuple_function.png
+![] (https://github.com/charantej224/Lab1_Python_DeepLearning/blob/master/ScreenShots/ICP_Q_1/Q_2_Sorted_tuple_function.png)
 
 
 

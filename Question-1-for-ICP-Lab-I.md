@@ -14,7 +14,7 @@ Solution: In **StringOperations** class, we declared a method with name **longes
 
 
 
-##SIMHAM
+
 ![](https://github.com/charantej224/Lab1_Python_DeepLearning/blob/master/ScreenShots/ICP_Q_1/Main_File_Q_1.png)
 ![Longest_substring](ScreenShots/ICP_Q_1/Longest_substring_fun_Q_1.png) <br/>
 

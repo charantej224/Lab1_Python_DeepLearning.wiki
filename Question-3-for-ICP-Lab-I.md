@@ -1,7 +1,5 @@
 # ICP Lab-I 
-## Q.3)     3) Write a python program to create any one of the following management systems. <br/>
-1. Airline Booking Reservation System (e.g. classes Flight, Person, Employee,   Passenger etc.)<br/>
-2. Library Management System(eg: Student, Book, Faculty, Department etc.)<br/>
+## Q.3)     3) Write a python program to create any one of the following management systems. <br/> 1. Airline Booking Reservation System (e.g. classes Flight, Person, Employee,   Passenger etc.)<br/> 2. Library Management System(eg: Student, Book, Faculty, Department etc.)<br/>
 
 Solution: In **StringOperations** class, we declared a method with name **longest_subtring** which accepts only one argument i.e., input and performs the operation to find the longest sub string as follows.</br>
 

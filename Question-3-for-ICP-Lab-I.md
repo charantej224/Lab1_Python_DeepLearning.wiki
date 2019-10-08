@@ -56,7 +56,7 @@
 **Contributions**
 
 **Charan Tej Thota(32)**
-He Contributed in developing the main functionality of the Flight Ticket Booking such as **airlines_main**, **config.json**, **Objecthandlers**, **ticket**, **flight**.
+He Contributed in developing the main functionality of the Flight Ticket Booking such as **airlines_main**, **config.json**, **Objecthandlers**, **flight**.
 
 **Siva Kumar Buddi(11)**
-He contributed in developing the Passenger Information **Passenger**, **Person**, **employee**
+He contributed in developing the Passenger Information **Passenger**, **Person**, **employee**, **ticket**

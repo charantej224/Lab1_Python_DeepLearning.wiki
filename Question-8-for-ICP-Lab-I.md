@@ -8,7 +8,7 @@ Worst Correlated Features: <br/>
 []!(https://github.com/charantej224/Lab1_Python_DeepLearning/blob/master/ScreenShots/ICP_Q_1/Q_8_Worst_Correlated.png)
 
 RMSE and R-Square: <br/>
-(https://github.com/charantej224/Lab1_Python_DeepLearning/blob/master/ScreenShots/ICP_Q_1/Q_8_R2_RMSE.png)
+[]!(https://github.com/charantej224/Lab1_Python_DeepLearning/blob/master/ScreenShots/ICP_Q_1/Q_8_R2_RMSE.png)
 
 
 

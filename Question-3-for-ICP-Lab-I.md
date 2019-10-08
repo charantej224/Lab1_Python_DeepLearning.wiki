@@ -1,6 +1,9 @@
 # ICP Lab-I 
 ## Q.3)     3) Write a python program to create any one of the following management systems. <br/> 1. Airline Booking Reservation System (e.g. classes Flight, Person, Employee,   Passenger etc.)<br/> 2. Library Management System(eg: Student, Book, Faculty, Department etc.)<br/>
 
+**Explanation:** In this application, we developed Airline Ticket Booking System which makes use of several features such as name of the passenger, gender, date of birth, source and destination places, pilot information, type of class passenger interested in such as Business, First, Economy and Premium economy.
+
+
 **Source Code**
      ![AirlinesMainFile](https://github.com/charantej224/Lab1_Python_DeepLearning/blob/master/ScreenShots/ICP_Q_1/Q_3_AirlinesSC.png)
 

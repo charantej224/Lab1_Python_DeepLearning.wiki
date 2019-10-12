@@ -24,8 +24,11 @@
 **Trigram output**
 ![Trigram output](https://github.com/charantej224/Lab1_Python_DeepLearning/blob/master/ScreenShots/ICP_Q_1/Q_7_Trigram_output.png)
 
-**Trigram repetition output**
-![Trigram Repetition output](https://github.com/charantej224/Lab1_Python_DeepLearning/blob/master/ScreenShots/ICP_Q_1/Q_7_Trigrams_Appending_file.png)
-
 **Top 10 repeated trigrams**
 ![Top10](https://github.com/charantej224/Lab1_Python_DeepLearning/blob/master/ScreenShots/ICP_Q_1/Q_7_Trigrams_Result.png)
+
+**Trigram Appending  output**
+![Trigram Repetition output](https://github.com/charantej224/Lab1_Python_DeepLearning/blob/master/ScreenShots/ICP_Q_1/Q_7_Trigrams_Appending_file.png)
+
+**Concatinating String**
+![ConcatinatingString](https://github.com/charantej224/Lab1_Python_DeepLearning/blob/master/ScreenShots/ICP_Q_1/Q_7_concatnateresult.png)

@@ -1,4 +1,7 @@
 #  Python Deep Learning Lab 1   
+
+***
+
   Goal of this repository is to create a working solutions for the problems posted in Lab1. The topics covered as part of this repository would be as follows  
 ### 1. Python Fundementals
     * String Handling

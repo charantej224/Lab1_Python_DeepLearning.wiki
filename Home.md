@@ -26,6 +26,11 @@ exploratory data analysis (EDA) is an approach to analyzing data sets to summari
 ### 6. WebScrapping
 Web scraping is an automated method used to extract large amounts of data from websites. The data on the websites are unstructured. Web scraping helps collect these unstructured data and store it in a structured form.
 
+### Installation Requirements:
+1. Conda
+2. Pycharm
+3. Python 
+
 ### References:
 1. https://www.wikipedia.org
 2. in class programming modules.

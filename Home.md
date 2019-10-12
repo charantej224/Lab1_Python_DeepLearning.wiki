@@ -3,7 +3,8 @@
 ***
 
 _Goal of this repository is to create a working solutions for the problems posted in Lab1. The topics covered as part of this repository would be as follows_  
-### 1. Python Fundementals
+### 1. Python Fundementals  
+Python is an interpreted, high-level, general-purpose programming language
     * String Handling
     * Inheritance
     * Web Scraping

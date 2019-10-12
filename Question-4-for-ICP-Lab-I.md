@@ -1,4 +1,10 @@
 # ICP Lab-I 
+
+
+## Q.4)Go  to https://scikit-learn.org/stable/modules/clustering.html#clustering and fetch comparison of the clustering algorithms in scikit-learn.<br/> Hint: Use BeautifulSoup package.
+
+
+## **Earlier Question**
 ## Q.4) Go to https://www.umkc.edu/calendar/ and fetch the calendar of events of current month and store it into the file in the same format.<br/> (Eg: Date,Time,Event,Location)<br/> Hint:Use BeautifulSoup package. <br/>
 
 Solution: In **StringOperations** class, we declared a method with name **longest_subtring** which accepts only one argument i.e., input and performs the operation to find the longest sub string as follows.</br>

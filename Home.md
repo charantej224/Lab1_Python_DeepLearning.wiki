@@ -7,7 +7,6 @@ _Goal of this repository is to create a working solutions for the problems poste
 Python is an interpreted, high-level, general-purpose programming language  
 * String Handling  
 * Inheritance  
-* Web Scraping  
 ### 2. Classification 
 In machine learning and statistics, classification is a supervised learning approach in which the computer program learns from the data input given to it and then uses this learning to classify new observation.  
 * Naïve Bayes  
@@ -23,3 +22,6 @@ Natural language processing (NLP) is a subfield of linguistics, computer science
 * Trigams  
 ### 5. Exploratory Data Analysis  
 exploratory data analysis (EDA) is an approach to analyzing data sets to summarize their main characteristics, often with visual methods. A statistical model can be used or not, but primarily EDA is for seeing what the data can tell us beyond the formal modeling or hypothesis testing task
+
+### 6. WebScrapping
+Web scraping is an automated method used to extract large amounts of data from websites. The data on the websites are unstructured. Web scraping helps collect these unstructured data and store it in a structured form.

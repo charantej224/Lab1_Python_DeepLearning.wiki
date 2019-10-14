@@ -2,9 +2,9 @@
 
 ***
 ## Developers:
-* **Team Number 8**  
-* **Siva Kumar Buddi 11**  
-* **Charan Tej Thota 32**  
+* **Lab ID - 8**  
+* **Siva Kumar Buddi - 11**  
+* **Charan Tej Thota - 32**  
 
 _Goal of this repository is to create a working solutions for the problems posted in Lab1. The topics covered as part of this repository would be as follows_  
 ### 1. Python Fundementals  

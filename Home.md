@@ -1,8 +1,7 @@
 #  Python Deep Learning Lab 1
 
 ***
-## Developers:
-* **Lab ID - 8**  
+## Developers: **Lab ID - 8**  
 * **Siva Kumar Buddi - 11**  
 * **Charan Tej Thota - 32**  
 
